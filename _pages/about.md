@@ -43,6 +43,7 @@ My research focuses on the research and application of robotics and embodied int
     <li> 🔥🔥🔥 Checkout our recent <a href="https://zhikaixu24.github.io/projects/DAS/">DAS</a> for automatically generating publication-oriented academic surveys within 1 hour. </li>
     <li> 🔥🔥🔥 Checkout our recent <a href="https://haojunchen663.github.io/projects/PixVerve/">PixVerve</a> for native 100MP image generation. </li>
     <li> 🔥🔥🔥 Checkout our recent <a href="https://ryanchenyn.github.io/projects/JAVEdit/">JAVEdit</a> for joint audio-visual instruction-guided video editing. </li>
+    <li><i>2026.11.27</i>: &nbsp;🎉🎉🎉 <a href="https://doi.org/10.6084/m9.figshare.34499301">MIMA (Multimodal Intelligent Metamorphosis Architecture)</a> is accepted by <strong>Nature Communications 2026</strong>. </li>
     <li><i>2026.11.22</i>: &nbsp;🎉🎉🎉 报告题目"从智能体到具身智能" @ 2026国家工业软件大会. 🔭🔭🔭 </li>
     <li><i>2026.10.07</i>: &nbsp;🎉🎉🎉 Selected for the <strong><a href="https://top2percentscientists.com/stanford-elsevier-top-2-scientists-list-2026/">Stanford/Elsevier Top 2% Scientists List (2026)</a> </strong>. </li> 
     <li><i>2026.10.03</i>: &nbsp;🎉🎉🎉 <a href="https://ieeexplore.ieee.org/document/11717537">PAGE</a> is accepted by <strong>TCSVT 2026</strong>. </li>
