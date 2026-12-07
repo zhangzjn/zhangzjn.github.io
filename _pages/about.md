@@ -29,8 +29,8 @@ My research focuses on the research and application of robotics and embodied int
 🌱 <span style="color:#b02418; font-weight:bold;"><strong>Other Supporting Research Directions</strong></span>: 🥝 embodied hardware design (humanoid robots, smart glasses, etc.), interdisciplinary fundamental researches, the development of next-generation brain-inspired, etc.
 
 
-🔥🔥🔥 <span style="color:#b02418; font-weight:bold;"><strong>我正在寻找具备自驱力的2028级硕士研究生、直博生、博士生，以及科研实习生、科研助理与博士后加入[APRIL](https://april.zju.edu.cn/our-team)课题组，主要关注[具身智能](), [机器人](), 以及[多模态理解与生成]()方向，有上述研究方向相关科研经历者优先考虑。</strong></span> 🔥🔥🔥<br>
-🔥🔥🔥 <span style="color:#b02418; font-weight:bold;"><strong>I am looking for self-motivated prospective master students, direct-entry PhD students, PhD students (2027 intake), as well as research interns, research assistants and postdoctoral fellows to join [Prof. Yong Liu's](https://april.zju.edu.cn/our-team) research group. Candidates with research experience in the aforementioned research areas will be given priority.</strong></span> 🔥🔥🔥<br>
+🔥🔥🔥 <span style="color:#b02418; font-weight:bold;"><strong>我正在寻找具备自驱力的2028级硕士研究生、直博生、博士生（需提前6个月联系），以及科研实习生（本校）与博士后加入[APRIL](https://april.zju.edu.cn/our-team)课题组，主要关注[具身智能](), [机器人](), 以及[多模态理解与生成]()方向，有上述研究方向相关科研经历者优先考虑。</strong></span> 🔥🔥🔥<br>
+🔥🔥🔥 <span style="color:#b02418; font-weight:bold;"><strong>I am looking for self-motivated prospective master students, direct-entry PhD students, PhD students (2027 intake), as well as research interns and postdoctoral fellows to join [Prof. Yong Liu's](https://april.zju.edu.cn/our-team) research group. Candidates with research experience in the aforementioned research areas will be given priority.</strong></span> 🔥🔥🔥<br>
 
 # 🔥 News
 <div style="max-height: 56em; overflow-y: auto;">
@@ -43,6 +43,7 @@ My research focuses on the research and application of robotics and embodied int
     <li> 🔥🔥🔥 Checkout our recent <a href="https://zhikaixu24.github.io/projects/DAS/">DAS</a> for automatically generating publication-oriented academic surveys within 1 hour. </li>
     <li> 🔥🔥🔥 Checkout our recent <a href="https://haojunchen663.github.io/projects/PixVerve/">PixVerve</a> for native 100MP image generation. </li>
     <li> 🔥🔥🔥 Checkout our recent <a href="https://ryanchenyn.github.io/projects/JAVEdit/">JAVEdit</a> for joint audio-visual instruction-guided video editing. </li>
+    <li><i>2026.12.01</i>: &nbsp;🎉🎉🎉 <a href="https://arxiv.org/abs/2606.19930">MobileForge</a> and <a href="https://arxiv.org/abs/2605.08129">CMRP</a> are accepted by <strong>AAAI 2027</strong>. </li>
     <li><i>2026.11.27</i>: &nbsp;🎉🎉🎉 <a href="https://doi.org/10.6084/m9.figshare.34499301">MIMA (Multimodal Intelligent Metamorphosis Architecture)</a> is accepted by <strong>Nature Communications 2026</strong>. </li>
     <li><i>2026.11.22</i>: &nbsp;🎉🎉🎉 报告题目"从智能体到具身智能" @ 2026国家工业软件大会. 🔭🔭🔭 </li>
     <li><i>2026.10.07</i>: &nbsp;🎉🎉🎉 Selected for the <strong><a href="https://top2percentscientists.com/stanford-elsevier-top-2-scientists-list-2026/">Stanford/Elsevier Top 2% Scientists List (2026)</a> </strong>. </li> 
